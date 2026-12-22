@@ -5,7 +5,7 @@ Bề rộng tính đến viền| 320px
 Bề rộng vùng nội dung| 273.6px
 Lề trái, lề phải| 27.2
 Chiều cao tính đến viền| 175.6
-Bề rộng thẻ tính đến viền khi Cỡ chữ Lớn (tải lại trang)| 425.6px
+Bề rộng thẻ tính đến viền khi Cỡ chữ Lớn (tải lại trang)| 400px
 ## 2. Nếu bỏ quy tắc `box-sizing`, thẻ rộng bao nhiêu và vì sao?
 Nếu bỏ quy tắc `box-sizing: border-box`, thẻ rộng 366.4px vì khi đó thuộc tính `width: 320px` chỉ tính vùng nội dung. Padding trái phải cộng thêm 40px và border trái phải cộng thêm 6.4px.
 ## 3. Vì sao ở Cỡ chữ Lớn thẻ rộng hơn khung 390 px?
